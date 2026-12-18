@@ -29,15 +29,17 @@ I’m a seasoned software designer with over 20 years of experience. I am passio
 
 **[Cafe Online Ordering](https://github.com/mgraphic/SBC-Cafe-Mobile-Order)** | A work-in-progress application that allows visiters to order coffee and other cafe items at South Bay Church in Florida.
 
-**[Cipher Token](https://github.com/mgraphic/cipher-token)** [ [npm](https://www.npmjs.com/package/@mgraphic/cipher-token) ] | A published NPM package that simplifies encoding and decoding secrets keys to be stored in non-private locations
+**[Cipher Token](https://github.com/mgraphic/cipher-token)** [ [npm](https://www.npmjs.com/package/@mgraphic/cipher-token) ] | A published NPM package that simplifies encoding and decoding secrets keys to be stored in non-private locations.
 
-**[Word Finder](https://github.com/mgraphic/Word-Finder)** [ [demo](http://word-finder.kmarshall.com) ] | A mono repo application that provides a word search lookup for your favorite word games that harnesses Docker Compose
+**[Behringer X32 / Midas M32 Controller](https://github.com/mgraphic/SBC-X32-Controller)** | Free, open-source, web-based remote controller for Behringer X32 and Midas M32 digital mixing consoles. Designed for churches, worship ministries, and audio teams, featuring customizable faders, mute controls, real-time signal metering, and simplified audio control over a local network.
 
-**[Asteroid Fever](https://github.com/mgraphic/Asteroid-Fever)** [ [demo](http://kmarshall.com/asteroids) ] | A recreation of the popular Asteroids arcade game
+**[Word Finder](https://github.com/mgraphic/Word-Finder)** [ [demo](http://word-finder.kmarshall.com) ] | A mono repo application that provides a word search lookup for your favorite word games that harnesses Docker Compose.
 
-**[Wordle](https://github.com/mgraphic/Javascript-Wordle-Game-Demo)** [ [demo](http://kmarshall.com/wordle) ] | My take on the popular Wordle game
+**[Asteroid Fever](https://github.com/mgraphic/Asteroid-Fever)** [ [demo](http://kmarshall.com/asteroids) ] | A recreation of the popular Asteroids arcade game.
 
-**[Minesweeper](https://github.com/mgraphic/Javascript-Minesweeper-Game-Demo)** [ [demo](http://kmarshall.com/minesweeper) ] | My version of the popular Minesweeper computer game
+**[Wordle](https://github.com/mgraphic/Javascript-Wordle-Game-Demo)** [ [demo](http://kmarshall.com/wordle) ] | My take on the popular Wordle game.
+
+**[Minesweeper](https://github.com/mgraphic/Javascript-Minesweeper-Game-Demo)** [ [demo](http://kmarshall.com/minesweeper) ] | My version of the popular Minesweeper computer game.
 
 ## Connection
 
